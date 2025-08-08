@@ -1,0 +1,9 @@
+{
+  "1": { "id": 1, "task": "Learn NestJS" },
+  "2": {
+    "id": 2,
+    "task": "Build CRUD endpoints"
+  },
+  "3": { "id": 3, "task": "Add DTOs and validation" },
+  "4": { "id": 4, "task": "Use tasks.json as DB" }
+}
